@@ -29,9 +29,9 @@ MIC_DEVICE = None       # None = system default (auto-detect if unavailable);
 # ----------------------------------------------------------------------------
 # Whisper (faster-whisper)
 # ----------------------------------------------------------------------------
-# PC:            "base.en" (good balance) or "small.en" (more accurate, slower)
+# CPU:           "tiny.en" (fastest) or "base.en" (more accurate, slower)
 # Raspberry Pi:  "tiny.en"
-WHISPER_MODEL = "base.en"
+WHISPER_MODEL = "tiny.en"
 WHISPER_DEVICE = "cpu"
 WHISPER_COMPUTE_TYPE = "int8"   # int8 = fastest on CPU, tiny accuracy loss
 WHISPER_BEAM_SIZE = 1           # 1 = fastest. 5 = slightly more accurate.
